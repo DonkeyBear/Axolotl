@@ -1053,7 +1053,7 @@
     "defaultMessage": "切換取代功能"
   },
   "files.editor.log-url-copied-text": {
-    "defaultMessage": "你的記錄檔網址已複製到剪貼簿。"
+    "defaultMessage": "你的紀錄檔網址已複製到剪貼簿。"
   },
   "files.editor.log-url-copied-title": {
     "defaultMessage": "記錄檔網址已複製"
@@ -1773,7 +1773,7 @@
     "defaultMessage": "建立時間：{ago}"
   },
   "label.dashboard": {
-    "defaultMessage": "資訊主頁"
+    "defaultMessage": "資訊首頁"
   },
   "label.delete": {
     "defaultMessage": "刪除"
@@ -4104,7 +4104,7 @@
     "defaultMessage": "暫無日誌"
   },
   "console.empty.instance-description": {
-    "defaultMessage": "點選右上角「開始遊戲」即可接收實時日誌"
+    "defaultMessage": "點選右上角「開始遊戲」即可接收即時日誌"
   },
   "console.empty.server-title": {
     "defaultMessage": "歡迎使用 Modrinth 伺服器！"
@@ -4347,13 +4347,13 @@
     "defaultMessage": "遊戲版本"
   },
   "drop.confirm.not-this": {
-    "message": "作为其他内容导入"
+    "message": "作為其他內容導入"
   },
   "app.drop.batch.scan.title": {
-    "message": "正在识别 {count, plural, one {# 个文件} other {# 个文件}}…"
+    "message": "正在識別 {count, plural, one {# 個文件} other {# 個文件}}…"
   },
   "app.drop.batch.scan.subtitle": {
-    "message": "已识别 {done} / {total}"
+    "message": "已識別 {done} / {total}"
   },
   "app.drop.batch.scan.cancel": {
     "message": "取消"
@@ -4362,16 +4362,16 @@
     "message": "等待"
   },
   "app.drop.batch.scan.scanning": {
-    "message": "扫描中"
+    "message": "掃描中"
   },
   "app.drop.batch.scan.done": {
-    "message": "已识别"
+    "message": "已識別"
   },
   "app.drop.batch.scan.skipped": {
-    "message": "已跳过"
+    "message": "已跳過"
   },
   "app.drop.batch.scan.error": {
-    "message": "失败"
+    "message": "失敗"
   },
   "drop.symlink_method.reset_changes": {
     "message": "重置更改"
@@ -4380,112 +4380,112 @@
     "message": "下一步"
   },
   "drop.symlink_method.instance_nav_label": {
-    "message": "切换到 {name}"
+    "message": "切換到 {name}"
   },
   "drop.symlink_method.detecting": {
-    "message": "检测中..."
+    "message": "檢測中..."
   },
   "drop.symlink_method.game_version": {
-    "message": "游戏版本"
+    "message": "遊戲版本"
   },
   "drop.symlink_method.import_path": {
-    "message": "版本路径"
+    "message": "版本路徑"
   },
   "drop.symlink_method.import_path_tooltip": {
-    "message": "导入路径"
+    "message": "導入路徑"
   },
   "drop.symlink_method.instance": {
-    "message": "实例"
+    "message": "實例"
   },
   "drop.symlink_method.loader": {
-    "message": "加载器"
+    "message": "載入器"
   },
   "drop.symlink_method.loader_type_unknown_tooltip": {
-    "message": "此版本安装有Mod，但未识别到加载器。"
+    "message": "此版本安裝有Mod，但未識別到載入器。"
   },
   "drop.symlink_method.loader_version": {
-    "message": "加载器版本"
+    "message": "載入器版本"
   },
   "drop.symlink_method.loader_version_unknown_tooltip": {
-    "message": "未检测到加载器版本，将使用自定义版本。"
+    "message": "未檢測到載入器版本，將使用自訂版本。"
   },
   "drop.symlink_method.latest": {
     "message": "最新"
   },
   "drop.symlink_method.method": {
-    "message": "导入方式"
+    "message": "導入方式"
   },
   "drop.symlink_method.missing": {
     "message": "缺失"
   },
   "drop.symlink_method.missing_path": {
-    "message": "没有可用的导入路径"
+    "message": "沒有可用的導入路徑"
   },
   "drop.symlink_method.not_available": {
     "message": "不可用"
   },
   "drop.symlink_method.plan_failed": {
-    "message": "未能估算进度"
+    "message": "未能估算進度"
   },
   "drop.symlink_method.unrecognized": {
-    "message": "未识别"
+    "message": "未識別"
   },
   "drop.symlink_method.custom": {
-    "message": "自定义"
+    "message": "自訂"
   },
   "drop.symlink_method.custom_tooltip": {
-    "message": "通常您不应该自定义它，除非您确认它识别错误。"
+    "message": "通常您不應該自訂它，除非您確認它識別錯誤。"
   },
   "drop.symlink_method.runtime_root": {
-    "message": "根目录"
+    "message": "根目錄"
   },
   "drop.symlink_method.runtime_root_tooltip": {
-    "message": "Runtime 根目录"
+    "message": "Runtime 根目錄"
   },
   "drop.symlink_method.search_game_version": {
-    "message": "搜索游戏版本"
+    "message": "搜索遊戲版本"
   },
   "drop.symlink_method.search_loader_version": {
-    "message": "搜索加载器版本"
+    "message": "搜索載入器版本"
   },
   "drop.symlink_method.select_game_version": {
-    "message": "选择游戏版本"
+    "message": "選擇遊戲版本"
   },
   "drop.symlink_method.select_instance": {
-    "message": "选择实例"
+    "message": "選擇實例"
   },
   "drop.symlink_method.select_loader_version": {
-    "message": "选择加载器版本"
+    "message": "選擇載入器版本"
   },
   "drop.symlink_method.stats": {
-    "message": "估计"
+    "message": "估計"
   },
   "drop.symlink_method.stats_cache": {
-    "message": "缓存"
+    "message": "快取"
   },
   "drop.symlink_method.stats_cache_tooltip": {
-    "message": "Axolotl 缓存"
+    "message": "Axolotl 快取"
   },
   "drop.symlink_method.stats_local": {
-    "message": "复用"
+    "message": "復用"
   },
   "drop.symlink_method.stats_local_tooltip": {
-    "message": "本地复用"
+    "message": "本地復用"
   },
   "drop.symlink_method.stats_migrate": {
-    "message": "迁移"
+    "message": "遷移"
   },
   "drop.symlink_method.stats_migrate_tooltip": {
-    "message": "需要迁移"
+    "message": "需要遷移"
   },
   "drop.symlink_method.stats_files": {
-    "message": "{files} 个文件"
+    "message": "{files} 個文件"
   },
   "drop.symlink_method.stats_network": {
-    "message": "下载"
+    "message": "下載"
   },
   "drop.symlink_method.stats_network_tooltip": {
-    "message": "需要下载"
+    "message": "需要下載"
   },
   "creation-flow.modal.import-instance.select-folder.description": {
     "defaultMessage": "匯入啟動器資料夾或 .minecraft 資料夾"
